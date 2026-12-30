@@ -1,0 +1,5 @@
+**/build
+/client/dist
+/client/.lustre
+*.log
+.DS_Store
